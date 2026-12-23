@@ -6,6 +6,8 @@ This is the stupidest thing I've ever made at 2-3am one night.
 
 ### requirements
 
+0. use hyprland.
+
 1. have workspace 4 free (Win+4)
 
 2. make sure you have limbo2.png in the folder - this is the key image
